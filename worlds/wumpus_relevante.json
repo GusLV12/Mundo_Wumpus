@@ -1,0 +1,8 @@
+{
+  "size": 4,
+  "start": [1, 1],
+  "pits": [[3, 3]],
+  "wumpus": [1, 3],
+  "gold": [4, 1],
+  "wumpus_alive": true
+}
